@@ -14,20 +14,20 @@
       "LocationImages": [
         {
           "filename":"1",
-          "path": "/Images/Location-Images/porto/1.jpg"
+          "path": "/Images/Location-Images/porto/1.webp"
         },
         {
           "filename":"2",
-          "path": "/Images/Location-Images/porto/2.jpg"
+          "path": "/Images/Location-Images/porto/2.webp"
         },
         {
           "filename":"3",
-          "path": "/Images/Location-Images/porto/3.jpg"
+          "path": "/Images/Location-Images/porto/3.webp"
         }
       ],
       "thumbnail": {
         "filename": "3",
-        "path": "/Images/Location-Images/porto/3.jpg"
+        "path": "/Images/Location-Images/porto/3-thumb.webp"
     }
     },
     {
@@ -45,20 +45,20 @@
       "LocationImages": [
         {
           "filename":"1",
-          "path": "/Images/Location-Images/barcelona/1.jpg"
+          "path": "/Images/Location-Images/barcelona/1.webp"
         },
         {
           "filename":"2",
-          "path": "/Images/Location-Images/barcelona/2.jpg"
+          "path": "/Images/Location-Images/barcelona/2.webp"
         },
         {
           "filename":"3",
-          "path": "/Images/Location-Images/barcelona/3.jpg"
+          "path": "/Images/Location-Images/barcelona/3.webp"
         }
       ],
       "thumbnail": {
         "filename": "3",
-        "path": "/Images/Location-Images/barcelona/3.jpg"
+        "path": "/Images/Location-Images/barcelona/3-thumb.webp"
     }
     },
     {
@@ -76,20 +76,20 @@
       "LocationImages": [
         {
           "filename":"1",
-          "path": "/Images/Location-Images/combarro/1.jpg"
+          "path": "/Images/Location-Images/combarro/1.webp"
         },
         {
           "filename":"2",
-          "path": "/Images/Location-Images/combarro/2.jpg"
+          "path": "/Images/Location-Images/combarro/2.webp"
         },
         {
           "filename":"3",
-          "path": "/Images/Location-Images/combarro/3.jpg"
+          "path": "/Images/Location-Images/combarro/3.webp"
         }
       ],
       "thumbnail": {
         "filename": "3",
-        "path": "/Images/Location-Images/combarro/3.jpg"
+        "path": "/Images/Location-Images/combarro/3-thumb.webp"
     }
     },
     {
@@ -107,20 +107,20 @@
       "LocationImages": [
         {
           "filename":"1",
-          "path": "/Images/Location-Images/amsterdam/1.jpg"
+          "path": "/Images/Location-Images/amsterdam/1.webp"
         },
         {
           "filename":"2",
-          "path": "/Images/Location-Images/amsterdam/2.jpg"
+          "path": "/Images/Location-Images/amsterdam/2.webp"
         },
         {
           "filename":"3",
-          "path": "/Images/Location-Images/amsterdam/3.jpg"
+          "path": "/Images/Location-Images/amsterdam/3.webp"
         }
       ],
       "thumbnail": {
         "filename": "2",
-        "path": "/Images/Location-Images/amsterdam/2.jpg"
+        "path": "/Images/Location-Images/amsterdam/2-thumb.webp"
     }
     },
     {
@@ -138,20 +138,20 @@
         "LocationImages": [
         {
           "filename":"1",
-          "path": "/Images/Location-Images/sintra/1.jpg"
+          "path": "/Images/Location-Images/sintra/1.webp"
         },
         {
           "filename":"2",
-          "path": "/Images/Location-Images/sintra/2.jpg"
+          "path": "/Images/Location-Images/sintra/2.webp"
         },
         {
           "filename":"3",
-          "path": "/Images/Location-Images/sintra/3.jpg"
+          "path": "/Images/Location-Images/sintra/3.webp"
         }
       ],
       "thumbnail": {
         "filename": "1",
-        "path": "/Images/Location-Images/sintra/1.jpg"
+        "path": "/Images/Location-Images/sintra/1-thumb.webp"
     }
       }
   ]
